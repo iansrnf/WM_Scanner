@@ -1,0 +1,19 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Android: assemble debug",
+            "type": "shell",
+            "command": ".\\gradlew.bat assembleDebug",
+            "group": "build",
+            "problemMatcher": []
+        },
+        {
+            "label": "Android: compile Java",
+            "type": "shell",
+            "command": ".\\gradlew.bat compileDebugJavaWithJavac",
+            "group": "build",
+            "problemMatcher": []
+        }
+    ]
+}

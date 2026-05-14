@@ -9,6 +9,7 @@ public final class WaterMeterReading {
     private final Integer dialValue;
     private final float dialConfidence;
     private final String ocrText;
+    private final Bitmap registerCropBitmap;
     private final Bitmap previewBitmap;
 
     public WaterMeterReading(
@@ -18,6 +19,7 @@ public final class WaterMeterReading {
             Integer dialValue,
             float dialConfidence,
             String ocrText,
+            Bitmap registerCropBitmap,
             Bitmap previewBitmap
     ) {
         this.rawDigits = rawDigits;
@@ -26,6 +28,7 @@ public final class WaterMeterReading {
         this.dialValue = dialValue;
         this.dialConfidence = dialConfidence;
         this.ocrText = ocrText;
+        this.registerCropBitmap = registerCropBitmap;
         this.previewBitmap = previewBitmap;
     }
 
@@ -51,6 +54,10 @@ public final class WaterMeterReading {
 
     public String getOcrText() {
         return ocrText;
+    }
+
+    public Bitmap getRegisterCropBitmap() {
+        return registerCropBitmap;
     }
 
     public Bitmap getPreviewBitmap() {
